@@ -37,31 +37,22 @@ Total: **73,257** lines of code across **1985** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,126 · **Forks**: 569 · **Open issues**: 1,042 · **Contributors**: 232
+- **Stars**: 6,128 · **Forks**: 569 · **Open issues**: 1,042 · **Contributors**: 231
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 800 · **Open PRs**: 53 · **Closed issues**: 920 · **Open issues**: 122 · **Commits**: 4650
+- **Releases**: 122 · **Merged PRs**: 800 · **Open PRs**: 54 · **Closed issues**: 920 · **Open issues**: 122 · **Commits**: 4650
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 30 | 15 | 12 | 17 | 45 |
-| last60d | 2026-09-29 | 3 | 55 | 32 | 20 | 22 | 75 |
-| 90d | 2026-08-30 | 3 | 78 | 35 | 30 | 25 | 102 |
-| last180d | 2026-06-01 | 7 | 160 | 48 | 63 | 33 | 187 |
-| 360d | 2025-12-03 | 11 | 307 | 53 | 120 | 48 | 354 |
-| last720d | 2024-12-08 | 18 | 422 | 53 | 198 | 67 | 531 |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/pyinfra). **2** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `3.9.2` | ⚠️ outdated |
-| Alpine edge | `3.3.1` | ⚠️ outdated |
+| 30d | 2026-10-30 | 3 | 29 | 16 | 12 | 17 | 33 |
+| last60d | 2026-09-30 | 3 | 55 | 33 | 20 | 22 | 75 |
+| 90d | 2026-08-31 | 3 | 76 | 36 | 30 | 25 | 101 |
+| last180d | 2026-06-02 | 7 | 159 | 49 | 63 | 33 | 176 |
+| 360d | 2025-12-04 | 11 | 307 | 54 | 120 | 48 | 353 |
+| last720d | 2024-12-09 | 18 | 422 | 54 | 198 | 67 | 531 |
 
 ## Improve this data
 
@@ -72,4 +63,4 @@ Install metadata for pyinfra lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:46:57Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:53:01Z._
