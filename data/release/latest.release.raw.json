@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pyinfra-dev/pyinfra/releases/452846850",
-  "assets_url": "https://api.github.com/repos/pyinfra-dev/pyinfra/releases/452846850/assets",
-  "upload_url": "https://uploads.github.com/repos/pyinfra-dev/pyinfra/releases/452846850/assets{?name,label}",
-  "html_url": "https://github.com/pyinfra-dev/pyinfra/releases/tag/v3.11.2",
-  "id": 452846850,
+  "url": "https://api.github.com/repos/pyinfra-dev/pyinfra/releases/466554563",
+  "assets_url": "https://api.github.com/repos/pyinfra-dev/pyinfra/releases/466554563/assets",
+  "upload_url": "https://uploads.github.com/repos/pyinfra-dev/pyinfra/releases/466554563/assets{?name,label}",
+  "html_url": "https://github.com/pyinfra-dev/pyinfra/releases/tag/v3.11.3",
+  "id": 466554563,
   "author": {
     "login": "Fizzadar",
     "id": 1026154,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAYQmos4a_eUC",
-  "tag_name": "v3.11.2",
+  "node_id": "RE_kwDOAYQmos4bzw7D",
+  "tag_name": "v3.11.3",
   "target_commitish": "3.x",
   "name": "",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-11-20T15:14:58Z",
-  "updated_at": "2026-11-20T15:16:46Z",
-  "published_at": "2026-11-20T15:16:46Z",
+  "created_at": "2026-12-02T15:54:26Z",
+  "updated_at": "2026-12-02T15:59:30Z",
+  "published_at": "2026-12-02T15:59:30Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/pyinfra-dev/pyinfra/tarball/v3.11.2",
-  "zipball_url": "https://api.github.com/repos/pyinfra-dev/pyinfra/zipball/v3.11.2",
-  "body": "Core:\r\n\r\n- api: declare `FactBase.command` as a method to prevent `ty` errors (#2074) (@karlicoss)\r\n\r\nOperations/facts:\r\n\r\n- operations.apt: idempotency for virtual packages (#2010) (@wowi42)\r\n\r\nConnectors:\r\n\r\n- connectors.ssh: allow including the same ssh config file more than once (#2076)\r\n- connectors: add Docker image tag option (#2062) (@wowi42)\r\n- connectors.local: fragile sudo handling resulting in faillocks and premature errors. (#1689) (@Dexmachi)\r\n\r\nCLI:\r\n\r\n- cli: allow Cyclopts 5 (#2077) (@wowi42)\r\n\r\nDocs/meta:\r\n\r\n- ci: check operation argument collisions (#2061) (@wowi42)\r\n- ci: remove macOS 15 from CI (#2079) (@wowi42)\r\n\r\nOther:\r\n\r\n- fix: define __all__ for the public API packages (#2058) (@SparkDrago05)",
-  "mentions_count": 4
+  "tarball_url": "https://api.github.com/repos/pyinfra-dev/pyinfra/tarball/v3.11.3",
+  "zipball_url": "https://api.github.com/repos/pyinfra-dev/pyinfra/zipball/v3.11.3",
+  "body": "Core:\r\n\r\n- api: preserve deploy function return types in @deploy (#2105) (@orshih6)\r\n\r\nOperations/facts:\r\n\r\n- operations.apt: look up the package itself as well as its providers (#2107) (@TohruSu)\r\n- operations.git: compare config keys the way git normalises them (#2110) (@orshih6)\r\n- operations.files: clear a directory's setgid when files.directory sets a numeric mode (#2117) (@susheelg1197)\r\n- operations.apt: skip the provider lookup for installed packages (#2115) (@TohruSu)\r\n- operations.files: raise when a put time reference file is missing (#2127) (@itzzdev09)\r\n\r\nConnectors:\r\n\r\n- connectors: don't truncate the local file when get_file fails (#2123) (@qianeric-backup)\r\n\r\nCLI:\r\n\r\n- cli: report a --data value without \"=\" as a usage error (#2121) (@qianeric-backup)\r\n\r\nDocs/meta:\r\n\r\n- docs: fix deb.DebPackage example in facts.md (#2129) (@samuelmalpin)",
+  "mentions_count": 7
 }
