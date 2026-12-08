@@ -14,11 +14,11 @@ x install pyinfra
 
 ## Code insight
 
-Total: **73,568** lines of code across **1993** files in the top 5 languages.
+Total: **73,569** lines of code across **1993** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 39,908 | 2,005 | 8,905 | 265 |
+| Python | 39,909 | 2,005 | 8,905 | 265 |
 | Json | 28,334 | 0 | 18 | 1419 |
 | Yaml | 3,932 | 43 | 4 | 305 |
 | Toml | 744 | 23 | 129 | 3 |
@@ -33,26 +33,26 @@ Total: **73,568** lines of code across **1993** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.11.3` (2026-12-02)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 6,143 · **Forks**: 575 · **Open issues**: 1,042 · **Contributors**: 237
+- **Stars**: 6,146 · **Forks**: 575 · **Open issues**: 1,043 · **Contributors**: 237
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 811 · **Open PRs**: 56 · **Closed issues**: 921 · **Open issues**: 121 · **Commits**: 4661
+- **Releases**: 123 · **Merged PRs**: 812 · **Open PRs**: 57 · **Closed issues**: 921 · **Open issues**: 122 · **Commits**: 4662
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 29 | 16 | 10 | 13 | 0 |
-| last60d | 2026-10-07 | 4 | 60 | 35 | 19 | 21 | 0 |
-| 90d | 2026-09-07 | 4 | 85 | 38 | 26 | 23 | 0 |
-| last180d | 2026-06-09 | 5 | 166 | 48 | 63 | 32 | 0 |
-| 360d | 2025-12-11 | 12 | 317 | 56 | 120 | 47 | 0 |
-| last720d | 2024-12-16 | 19 | 433 | 56 | 199 | 66 | 539 |
+| 30d | 2026-11-08 | 4 | 30 | 17 | 10 | 14 | 37 |
+| last60d | 2026-10-09 | 4 | 61 | 36 | 19 | 22 | 69 |
+| 90d | 2026-09-09 | 4 | 85 | 38 | 26 | 24 | 96 |
+| last180d | 2026-06-11 | 5 | 145 | 48 | 60 | 31 | 165 |
+| 360d | 2025-12-13 | 12 | 318 | 57 | 120 | 47 | 365 |
+| last720d | 2024-12-18 | 19 | 434 | 57 | 198 | 67 | 540 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for pyinfra lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:24:31Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:05:46Z._
