@@ -14,13 +14,13 @@ x install pyinfra
 
 ## Code insight
 
-Total: **73,569** lines of code across **1993** files in the top 5 languages.
+Total: **73,800** lines of code across **1996** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 39,909 | 2,005 | 8,905 | 265 |
+| Python | 40,115 | 2,013 | 8,945 | 265 |
 | Json | 28,334 | 0 | 18 | 1419 |
-| Yaml | 3,932 | 43 | 4 | 305 |
+| Yaml | 3,957 | 43 | 4 | 308 |
 | Toml | 744 | 23 | 129 | 3 |
 | Css | 417 | 72 | 77 | 1 |
 
@@ -37,22 +37,22 @@ Total: **73,569** lines of code across **1993** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,146 · **Forks**: 575 · **Open issues**: 1,043 · **Contributors**: 237
+- **Stars**: 6,149 · **Forks**: 576 · **Open issues**: 1,045 · **Contributors**: 238
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 812 · **Open PRs**: 57 · **Closed issues**: 921 · **Open issues**: 122 · **Commits**: 4662
+- **Releases**: 123 · **Merged PRs**: 815 · **Open PRs**: 53 · **Closed issues**: 921 · **Open issues**: 124 · **Commits**: 4665
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 30 | 17 | 10 | 14 | 37 |
-| last60d | 2026-10-09 | 4 | 61 | 36 | 19 | 22 | 69 |
-| 90d | 2026-09-09 | 4 | 85 | 38 | 26 | 24 | 96 |
-| last180d | 2026-06-11 | 5 | 145 | 48 | 60 | 31 | 165 |
-| 360d | 2025-12-13 | 12 | 318 | 57 | 120 | 47 | 365 |
-| last720d | 2024-12-18 | 19 | 434 | 57 | 198 | 67 | 540 |
+| 30d | 2026-11-09 | 4 | 33 | 15 | 10 | 14 | 40 |
+| last60d | 2026-10-10 | 4 | 64 | 34 | 19 | 24 | 72 |
+| 90d | 2026-09-10 | 4 | 86 | 36 | 26 | 26 | 99 |
+| last180d | 2026-06-12 | 5 | 146 | 45 | 57 | 33 | 168 |
+| 360d | 2025-12-14 | 12 | 321 | 53 | 120 | 49 | 368 |
+| last720d | 2024-12-19 | 19 | 436 | 53 | 198 | 68 | 543 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for pyinfra lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:05:46Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:42:23Z._
