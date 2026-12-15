@@ -18,7 +18,7 @@ Total: **74,527** lines of code across **2014** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 40,610 | 2,044 | 9,047 | 266 |
+| Python | 40,610 | 2,045 | 9,047 | 266 |
 | Json | 28,373 | 0 | 18 | 1421 |
 | Yaml | 4,150 | 46 | 4 | 323 |
 | Toml | 744 | 23 | 129 | 3 |
@@ -37,22 +37,22 @@ Total: **74,527** lines of code across **2014** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,162 · **Forks**: 584 · **Open issues**: 1,056 · **Contributors**: 247
+- **Stars**: 6,163 · **Forks**: 585 · **Open issues**: 1,057 · **Contributors**: 247
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 826 · **Open PRs**: 49 · **Closed issues**: 930 · **Open issues**: 126 · **Commits**: 4676
+- **Releases**: 123 · **Merged PRs**: 827 · **Open PRs**: 51 · **Closed issues**: 930 · **Open issues**: 127 · **Commits**: 4677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 40 | 16 | 16 | 16 | 42 |
-| last60d | 2026-10-15 | 4 | 59 | 23 | 24 | 28 | 78 |
-| 90d | 2026-09-15 | 4 | 92 | 36 | 32 | 30 | 107 |
-| last180d | 2026-06-17 | 5 | 152 | 45 | 64 | 33 | 178 |
-| 360d | 2025-12-19 | 12 | 332 | 49 | 128 | 52 | 375 |
-| last720d | 2024-12-24 | 19 | 446 | 49 | 205 | 71 | 554 |
+| 30d | 2026-11-15 | 3 | 41 | 18 | 16 | 17 | 43 |
+| last60d | 2026-10-16 | 4 | 60 | 25 | 24 | 29 | 79 |
+| 90d | 2026-09-16 | 4 | 93 | 38 | 32 | 31 | 108 |
+| last180d | 2026-06-18 | 5 | 152 | 47 | 64 | 34 | 179 |
+| 360d | 2025-12-20 | 12 | 333 | 51 | 128 | 53 | 376 |
+| last720d | 2024-12-25 | 19 | 447 | 51 | 205 | 72 | 555 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for pyinfra lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:42:17Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:10:15Z._
