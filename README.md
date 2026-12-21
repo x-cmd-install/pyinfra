@@ -37,22 +37,22 @@ Total: **75,473** lines of code across **2055** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,173 · **Forks**: 590 · **Open issues**: 1,065 · **Contributors**: 248
+- **Stars**: 6,173 · **Forks**: 591 · **Open issues**: 1,070 · **Contributors**: 248
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 835 · **Open PRs**: 56 · **Closed issues**: 944 · **Open issues**: 121 · **Commits**: 4686
+- **Releases**: 123 · **Merged PRs**: 835 · **Open PRs**: 60 · **Closed issues**: 944 · **Open issues**: 126 · **Commits**: 4686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 37 | 25 | 12 | 15 | 51 |
-| last60d | 2026-10-21 | 4 | 65 | 32 | 27 | 31 | 87 |
-| 90d | 2026-09-21 | 4 | 98 | 45 | 36 | 32 | 116 |
-| last180d | 2026-06-23 | 5 | 157 | 53 | 67 | 34 | 187 |
-| 360d | 2025-12-25 | 12 | 339 | 56 | 137 | 51 | 384 |
-| last720d | 2024-12-30 | 19 | 454 | 56 | 217 | 68 | 564 |
+| 30d | 2026-11-21 | 1 | 37 | 27 | 12 | 20 | 36 |
+| last60d | 2026-10-22 | 4 | 65 | 36 | 27 | 36 | 82 |
+| 90d | 2026-09-22 | 4 | 97 | 49 | 35 | 37 | 110 |
+| last180d | 2026-06-24 | 5 | 156 | 57 | 67 | 39 | 186 |
+| 360d | 2025-12-26 | 12 | 339 | 60 | 136 | 56 | 384 |
+| last720d | 2024-12-31 | 19 | 454 | 60 | 217 | 73 | 564 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for pyinfra lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:33:17Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:09:20Z._
