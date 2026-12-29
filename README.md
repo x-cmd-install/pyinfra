@@ -14,11 +14,11 @@ x install pyinfra
 
 ## Code insight
 
-Total: **83,920** lines of code across **2303** files in the top 5 languages.
+Total: **85,276** lines of code across **2303** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 45,945 | 2,287 | 10,094 | 293 |
+| Python | 47,301 | 2,397 | 10,444 | 293 |
 | Json | 29,341 | 0 | 20 | 1427 |
 | Yaml | 7,204 | 63 | 9 | 579 |
 | Toml | 779 | 23 | 136 | 3 |
@@ -37,22 +37,22 @@ Total: **83,920** lines of code across **2303** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,187 · **Forks**: 602 · **Open issues**: 1,082 · **Contributors**: 259
+- **Stars**: 6,188 · **Forks**: 604 · **Open issues**: 1,095 · **Contributors**: 259
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 898 · **Open PRs**: 32 · **Closed issues**: 984 · **Open issues**: 98 · **Commits**: 4749
+- **Releases**: 124 · **Merged PRs**: 901 · **Open PRs**: 34 · **Closed issues**: 984 · **Open issues**: 111 · **Commits**: 4752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 80 | 19 | 30 | 10 | 94 |
-| last60d | 2026-10-29 | 5 | 118 | 23 | 52 | 17 | 132 |
-| 90d | 2026-09-29 | 5 | 150 | 28 | 63 | 19 | 174 |
-| last180d | 2026-07-01 | 6 | 215 | 30 | 96 | 21 | 249 |
-| 360d | 2026-01-02 | 13 | 399 | 32 | 166 | 38 | 439 |
-| last720d | 2025-01-07 | 20 | 517 | 32 | 252 | 50 | 612 |
+| 30d | 2026-11-29 | 2 | 81 | 22 | 30 | 23 | 0 |
+| last60d | 2026-10-30 | 5 | 119 | 26 | 52 | 30 | 0 |
+| 90d | 2026-09-30 | 5 | 152 | 31 | 63 | 32 | 0 |
+| last180d | 2026-07-02 | 6 | 218 | 32 | 95 | 34 | 0 |
+| 360d | 2026-01-03 | 13 | 401 | 34 | 165 | 51 | 0 |
+| last720d | 2025-01-08 | 20 | 520 | 34 | 252 | 63 | 615 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for pyinfra lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:18:26Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:16:58Z._
