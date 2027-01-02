@@ -2,96 +2,96 @@ about:
   description: "🔧 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands."
   license: MIT
   homepage: https://pyinfra.com
-  head: 33ca64a
+  head: b6439b1
   archived: false
   latestVersion: "v3.12.0"
   latestRelease: "v3.12.0"
   latestPrerelease: "v3.0.beta2"
-  collectedAt: 2027-01-01T07:38:07Z
+  collectedAt: 2027-01-02T07:00:44Z
 timeline:
   created: 2014-10-19
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-27
   lastRelease: 2026-12-27
   lastPrerelease: 2024-06-08
 popularity:
-  star: 6196
+  star: 6197
   watcher: 38
-  fork: 609
+  fork: 613
   release: 124
   contributor: 265
-  pullRequest: 1173
+  pullRequest: 1179
   issue: 1100
 language:
-  Python: 2044277
+  Python: 2045608
   Shell: 7876
   HTML: 4922
   Jinja: 129
-totalBytes: 2057204
+totalBytes: 2058535
 recent:
   last30d:
-    since: 2026-12-02
-    release: 2
+    since: 2026-12-03
+    release: 1
     mergedPR: 94
-    openPR: 38
+    openPR: 42
     closedIssue: 37
     openIssue: 21
-    commit: 117
+    commit: 118
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
-    mergedPR: 134
-    openPR: 40
-    closedIssue: 56
+    mergedPR: 131
+    openPR: 45
+    closedIssue: 55
     openIssue: 26
-    commit: 155
+    commit: 156
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 5
-    mergedPR: 169
-    openPR: 46
-    closedIssue: 70
+    mergedPR: 170
+    openPR: 51
+    closedIssue: 69
     openIssue: 29
-    commit: 197
+    commit: 198
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
-    mergedPR: 236
-    openPR: 47
-    closedIssue: 101
+    mergedPR: 235
+    openPR: 52
+    closedIssue: 100
     openIssue: 31
-    commit: 272
+    commit: 273
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 12
-    mergedPR: 421
-    openPR: 49
-    closedIssue: 173
+    mergedPR: 422
+    openPR: 54
+    closedIssue: 172
     openIssue: 48
-    commit: 462
+    commit: 463
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 19
     mergedPR: 539
-    openPR: 49
+    openPR: 54
     closedIssue: 258
     openIssue: 60
-    commit: 628
+    commit: 629
 total:
   release: 124
-  mergedPR: 921
-  openPR: 49
+  mergedPR: 922
+  openPR: 54
   closedIssue: 992
   openIssue: 108
-  commit: 4772
+  commit: 4773
 ---
 path: /home/runner/.x-repo/github.com/pyinfra-dev/pyinfra
-collectedAt: 2027-01-01T07:38:11Z
+collectedAt: 2027-01-02T07:00:47Z
 loc:
   Python:
-    code: 48962
+    code: 48976
     comments: 2479
-    blanks: 10657
+    blanks: 10659
     files: 298
   Json:
     code: 29830
@@ -139,9 +139,9 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 89845
+  code: 89859
   comments: 6008
-  blanks: 12288
+  blanks: 12290
   files: 2572
 ---
 
